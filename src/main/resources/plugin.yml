@@ -1,0 +1,13 @@
+name: ExtraModelAddon
+version: 1.0.5
+main: com.extracraft.ExtraModelAddon
+api-version: "1.21"
+softdepend: [ModelEngine, Denizen]
+commands:
+  extramodel:
+    description: Player-only ModelEngine model control (spawn/anim/stop/despawn/move)
+    aliases: [emodel, pmodel]
+    usage: "/extramodel <spawn|move|anim|stop|despawn|clear|list|reload> ..."
+permissions:
+  extramodel.admin:
+    default: op

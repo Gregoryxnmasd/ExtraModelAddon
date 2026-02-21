@@ -1,0 +1,7 @@
+com\extracraft\me\SpawnedModel.class
+com\extracraft\commands\ExtraModelCommand.class
+com\extracraft\store\PlayerModelStore.class
+com\extracraft\ExtraModelAddon.class
+com\extracraft\me\ModelEngineBridge.class
+com\extracraft\util\TextUtil.class
+com\extracraft\me\SpawnedModel$Kind.class
